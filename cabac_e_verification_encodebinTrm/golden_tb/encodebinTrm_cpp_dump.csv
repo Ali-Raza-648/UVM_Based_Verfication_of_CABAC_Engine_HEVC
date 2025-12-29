@@ -1,0 +1,4 @@
+BIN,low,range,bitsLeft,bufferedByte,numBufferedBytes,binsCoded
+0,0,508,23,255,0,1
+1,64768,256,16,255,0,2
+0,129536,508,15,255,0,3
